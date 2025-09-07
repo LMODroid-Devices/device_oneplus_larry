@@ -5,5 +5,5 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_larry.mk
+    $(LOCAL_DIR)/lmodroid_larry.mk
 
